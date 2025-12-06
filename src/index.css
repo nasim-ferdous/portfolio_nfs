@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Minimal project styles — Tailwind is loaded via CDN in index.html */
+:root {
+  --brand-purple: #8b5cf6;
+  --brand-black: #111827;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* small utility fallbacks */
+.text-brand-black {
+  color: var(--brand-black);
+}
+.text-brand-purple {
+  color: var(--brand-purple);
+}
+
+/* responsive image defaults */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
